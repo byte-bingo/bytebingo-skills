@@ -1,4 +1,4 @@
-# Contributing to Byte Skills Hub
+# Contributing to ByteBingo Skills
 
 Thanks for helping agents use Byte safely. This repository is public and
 international: **all files, comments and skill text must be in English.**

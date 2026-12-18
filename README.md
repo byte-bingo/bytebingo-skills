@@ -1,6 +1,6 @@
-# Byte Skills Hub
+# ByteBingo Skills
 
-Byte Skills Hub is an open skills marketplace that gives AI agents native access to
+ByteBingo Skills is an open skills marketplace that gives AI agents native access to
 **Byte trading seats** — Hyperliquid perpetuals executed through Byte's risk-controlled
 REST API. Install a skill with one command, export an API key, and your agent can read
 market state, place and cancel orders, close positions and trigger emergency stops.
@@ -22,25 +22,25 @@ format.
 ### Add the skill to your project
 
 ```bash
-npx skills add byte-bingo/byte-skills-hub --skill byte-seat-trading --agent claude-code -y
+npx skills add https://github.com/byte-bingo/bytebingo-skills --skill byte-seat-trading --agent claude-code -y
 ```
 
 Install globally instead of into the current project:
 
 ```bash
-npx skills add byte-bingo/byte-skills-hub --skill byte-seat-trading --agent claude-code -g -y
+npx skills add https://github.com/byte-bingo/bytebingo-skills --skill byte-seat-trading --agent claude-code -g -y
 ```
 
 Install for every detected agent:
 
 ```bash
-npx skills add byte-bingo/byte-skills-hub --skill byte-seat-trading --agent '*' -y
+npx skills add https://github.com/byte-bingo/bytebingo-skills --skill byte-seat-trading --agent '*' -y
 ```
 
 Preview what the repository contains without installing:
 
 ```bash
-npx skills add byte-bingo/byte-skills-hub --list
+npx skills add https://github.com/byte-bingo/bytebingo-skills --list
 ```
 
 ### Configure credentials
@@ -79,6 +79,22 @@ skills/<vendor>/<skill>/
 ├── references/       # API details the agent loads on demand
 └── scripts/          # optional zero-dependency helpers
 ```
+
+---
+
+## SDKs and CLI
+
+Skills are the fastest path for agents. The same seat API is also available as a library
+or a terminal client:
+
+```bash
+npm install @bytebingo/seat        # TypeScript SDK
+pip install bytebingo-seat         # Python SDK
+npm install -g bytebingo-trade     # CLI: bytebingo-trade, alias bbt
+```
+
+- API contract: <https://gw.byte.bingo/v1/seat/docs/api.md>
+- CLI guide: <https://gw.byte.bingo/v1/seat/docs/cli.md>
 
 ---
 
